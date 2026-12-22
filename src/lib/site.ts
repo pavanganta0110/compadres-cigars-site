@@ -9,6 +9,7 @@ export const SITE = {
   description:
     "Experience the finest custom made cigars crafted by Compadres Cigars. We are a leading cigar manufacturer and importer, offering a wide range of premium cigars.",
   warning: "WARNING: Cigars Are Not A Safe Alternative To Cigarettes.",
+  nicotineWarning: "WARNING: These products contain nicotine. Nicotine is an addictive chemical.",
 };
 
 export type NavItem = { label: string; href: string; children?: NavItem[] };
