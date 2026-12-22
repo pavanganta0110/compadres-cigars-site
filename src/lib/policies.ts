@@ -48,7 +48,7 @@ export const TERMS: Policy = {
     { h: "Intellectual property", p: [
       `The ${name} name, logo, photographs and website content belong to us or our licensors. You may not copy or reuse them without our written permission.`,
     ] },
-    { h: "Health warning", p: [SITE.warning] },
+    { h: "Health warning", p: [SITE.warning, SITE.nicotineWarning] },
     { h: "Limitation of liability", p: [
       "To the fullest extent the law allows, we are not liable for indirect or consequential losses arising from use of this website or from products purchased, and our total liability for any claim is limited to the amount you paid us for the product concerned. Nothing in these Terms limits liability that cannot be limited by law.",
     ] },

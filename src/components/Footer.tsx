@@ -18,6 +18,7 @@ export default function Footer() {
           ))}
         </nav>
         <p>{SITE.warning}</p>
+        <p>{SITE.nicotineWarning}</p>
         <p>© Compadres Cigars. All rights reserved.</p>
       </div>
     </footer>
