@@ -1,0 +1,2 @@
+Card icons from https://github.com/aaronfagan/svg-credit-card-payment-icons (Apache License 2.0).
+The card names and marks belong to their owners.
